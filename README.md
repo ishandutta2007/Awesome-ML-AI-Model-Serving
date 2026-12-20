@@ -55,76 +55,76 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
+- **[Ollama (`ollama/ollama`)](https://github.com/ollama/ollama)** [![GitHub_Stars](https://img.shields.io/github/stars/ollama/ollama?style=social&color=white)](https://github.com/ollama/ollama/stargazers)  
   Developer-friendly open-source local and server AI runtime wrapping `llama.cpp` with `Modelfile` packaging, automatic GPU memory management, and REST APIs.
 
-- **[llama.cpp (`ggml-org/llama.cpp`)](https://github.com/ggml-org/llama.cpp)** [![GitHub stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
+- **[llama.cpp (`ggml-org/llama.cpp`)](https://github.com/ggml-org/llama.cpp)** [![GitHub_Stars](https://img.shields.io/github/stars/ggml-org/llama.cpp?style=social&color=white)](https://github.com/ggml-org/llama.cpp/stargazers)  
   Lightweight C/C++ AI inference engine enabling high-speed CPU, Apple Metal, CUDA, Vulkan, and ROCm serving with GGUF quantization and an OpenAI-compatible HTTP server.
 
-- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
+- **[vLLM (`vllm-project/vllm`)](https://github.com/vllm-project/vllm)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/vllm?style=social&color=white)](https://github.com/vllm-project/vllm/stargazers)  
   Industry-standard open-source high-throughput LLM and multimodal inference engine powered by PagedAttention, continuous batching, speculative decoding, and OpenAI-compatible APIs.
 
-- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Open-source AI gateway unifying 100+ self-hosted vLLM/Ollama and cloud model endpoints behind one OpenAI-compatible API with spend tracking and load balancing.
 
-- **[LocalAI (`mudler/LocalAI`)](https://github.com/mudler/LocalAI)** [![GitHub stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social&color=white)](https://github.com/mudler/LocalAI/stargazers)  
+- **[LocalAI (`mudler/LocalAI`)](https://github.com/mudler/LocalAI)** [![GitHub_Stars](https://img.shields.io/github/stars/mudler/LocalAI?style=social&color=white)](https://github.com/mudler/LocalAI/stargazers)  
   Self-hosted, community-driven drop-in OpenAI API replacement supporting LLMs, image generation, TTS, embeddings, and audio transcription on consumer GPUs and CPUs.
 
-- **[Ray Serve (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
+- **[Ray Serve (`ray-project/ray`)](https://github.com/ray-project/ray)** [![GitHub_Stars](https://img.shields.io/github/stars/ray-project/ray?style=social&color=white)](https://github.com/ray-project/ray/stargazers)  
   Scalable, framework-agnostic Python model serving library built on Ray for composing multi-model AI pipelines, fractional GPU sharing, and distributed autoscaling.
 
-- **[SGLang (`sgl-project/sglang`)](https://github.com/sgl-project/sglang)** [![GitHub stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social&color=white)](https://github.com/sgl-project/sglang/stargazers)  
+- **[SGLang (`sgl-project/sglang`)](https://github.com/sgl-project/sglang)** [![GitHub_Stars](https://img.shields.io/github/stars/sgl-project/sglang?style=social&color=white)](https://github.com/sgl-project/sglang/stargazers)  
   Fast serving framework for large language and vision-language models featuring RadixAttention automatic KV-cache reuse, zero-overhead CPU scheduling, and structured outputs.
 
-- **[NVIDIA TensorRT-LLM (`NVIDIA/TensorRT-LLM`)](https://github.com/NVIDIA/TensorRT-LLM)** [![GitHub stars](https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=social&color=white)](https://github.com/NVIDIA/TensorRT-LLM/stargazers)  
+- **[NVIDIA TensorRT-LLM (`NVIDIA/TensorRT-LLM`)](https://github.com/NVIDIA/TensorRT-LLM)** [![GitHub_Stars](https://img.shields.io/github/stars/NVIDIA/TensorRT-LLM?style=social&color=white)](https://github.com/NVIDIA/TensorRT-LLM/stargazers)  
   Open-source library compiling and optimizing AI models with custom CUDA kernels, FP8/INT4 quantization, and in-flight batching for maximum NVIDIA GPU throughput.
 
-- **[OpenVINO (`openvinotoolkit/openvino`)](https://github.com/openvinotoolkit/openvino)** [![GitHub stars](https://img.shields.io/github/stars/openvinotoolkit/openvino?style=social&color=white)](https://github.com/openvinotoolkit/openvino/stargazers)  
+- **[OpenVINO (`openvinotoolkit/openvino`)](https://github.com/openvinotoolkit/openvino)** [![GitHub_Stars](https://img.shields.io/github/stars/openvinotoolkit/openvino?style=social&color=white)](https://github.com/openvinotoolkit/openvino/stargazers)  
   Toolkit for optimizing and deploying deep learning and generative AI models across Intel CPUs, integrated GPUs, and NPUs.
 
-- **[OpenLLM (`bentoml/OpenLLM`)](https://github.com/bentoml/OpenLLM)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/OpenLLM?style=social&color=white)](https://github.com/bentoml/OpenLLM/stargazers)  
+- **[OpenLLM (`bentoml/OpenLLM`)](https://github.com/bentoml/OpenLLM)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/OpenLLM?style=social&color=white)](https://github.com/bentoml/OpenLLM/stargazers)  
   Open-source platform for operating and serving open-source LLMs in production with built-in OpenAI-compatible APIs, chat UI, and cloud/Kubernetes deployment.
 
-- **[NVIDIA Triton Inference Server (`triton-inference-server/server`)](https://github.com/triton-inference-server/server)** [![GitHub stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
+- **[NVIDIA Triton Inference Server (`triton-inference-server/server`)](https://github.com/triton-inference-server/server)** [![GitHub_Stars](https://img.shields.io/github/stars/triton-inference-server/server?style=social&color=white)](https://github.com/triton-inference-server/server/stargazers)  
   Production-grade open-source inference serving software supporting TensorRT, PyTorch, ONNX, vLLM, and Python backends with dynamic batching and concurrent model execution.
 
-- **[Hugging Face Text Generation Inference (`huggingface/text-generation-inference`)](https://github.com/huggingface/text-generation-inference)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers)  
+- **[Hugging Face Text Generation Inference (`huggingface/text-generation-inference`)](https://github.com/huggingface/text-generation-inference)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/text-generation-inference?style=social&color=white)](https://github.com/huggingface/text-generation-inference/stargazers)  
   Low-latency Rust/Python LLM serving toolkit with tensor parallelism, FlashAttention, continuous batching, and Prometheus metrics.
 
-- **[Cog (`replicate/cog`)](https://github.com/replicate/cog)** [![GitHub stars](https://img.shields.io/github/stars/replicate/cog?style=social&color=white)](https://github.com/replicate/cog/stargazers)  
+- **[Cog (`replicate/cog`)](https://github.com/replicate/cog)** [![GitHub_Stars](https://img.shields.io/github/stars/replicate/cog?style=social&color=white)](https://github.com/replicate/cog/stargazers)  
   Open-source tool packaging machine learning models into standard, production-ready Docker containers with automatic CUDA/cuDNN resolution and HTTP/OpenAPI servers.
 
-- **[BentoML (`bentoml/BentoML`)](https://github.com/bentoml/BentoML)** [![GitHub stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
+- **[BentoML (`bentoml/BentoML`)](https://github.com/bentoml/BentoML)** [![GitHub_Stars](https://img.shields.io/github/stars/bentoml/BentoML?style=social&color=white)](https://github.com/bentoml/BentoML/stargazers)  
   Apache-2.0 Python framework for packaging ML/AI models into standardized OCI containers (`Bentos`) with adaptive batching and multi-GPU worker orchestration.
 
-- **[NVIDIA Dynamo (`ai-dynamo/dynamo`)](https://github.com/ai-dynamo/dynamo)** [![GitHub stars](https://img.shields.io/github/stars/ai-dynamo/dynamo?style=social&color=white)](https://github.com/ai-dynamo/dynamo/stargazers)  
+- **[NVIDIA Dynamo (`ai-dynamo/dynamo`)](https://github.com/ai-dynamo/dynamo)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dynamo/dynamo?style=social&color=white)](https://github.com/ai-dynamo/dynamo/stargazers)  
   Open-source distributed datacenter inference framework orchestrating disaggregated prefill/decode workers, GPU resource planners, and KV-cache transfer across nodes.
 
-- **[LMDeploy (`InternLM/lmdeploy`)](https://github.com/InternLM/lmdeploy)** [![GitHub stars](https://img.shields.io/github/stars/InternLM/lmdeploy?style=social&color=white)](https://github.com/InternLM/lmdeploy/stargazers)  
+- **[LMDeploy (`InternLM/lmdeploy`)](https://github.com/InternLM/lmdeploy)** [![GitHub_Stars](https://img.shields.io/github/stars/InternLM/lmdeploy?style=social&color=white)](https://github.com/InternLM/lmdeploy/stargazers)  
   High-efficiency AI model compression, KV-cache quantization, and TurboMind C++ inference serving toolkit.
 
-- **[KServe (`kserve/kserve`)](https://github.com/kserve/kserve)** [![GitHub stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
+- **[KServe (`kserve/kserve`)](https://github.com/kserve/kserve)** [![GitHub_Stars](https://img.shields.io/github/stars/kserve/kserve?style=social&color=white)](https://github.com/kserve/kserve/stargazers)  
   CNCF standard Kubernetes model inference platform providing serverless scale-to-zero, canary rollouts, Hugging Face/vLLM runtimes, and disaggregated serving.
 
-- **[llm-d (`llm-d/llm-d`)](https://github.com/llm-d/llm-d)** [![GitHub stars](https://img.shields.io/github/stars/llm-d/llm-d?style=social&color=white)](https://github.com/llm-d/llm-d/stargazers)  
+- **[llm-d (`llm-d/llm-d`)](https://github.com/llm-d/llm-d)** [![GitHub_Stars](https://img.shields.io/github/stars/llm-d/llm-d?style=social&color=white)](https://github.com/llm-d/llm-d/stargazers)  
   Kubernetes-native distributed AI inference stack combining vLLM with KV-cache-aware routing, disaggregated prefill/decode, and Gateway API Inference Extension.
 
-- **[AIBrix (`vllm-project/aibrix`)](https://github.com/vllm-project/aibrix)** [![GitHub stars](https://img.shields.io/github/stars/vllm-project/aibrix?style=social&color=white)](https://github.com/vllm-project/aibrix/stargazers)  
+- **[AIBrix (`vllm-project/aibrix`)](https://github.com/vllm-project/aibrix)** [![GitHub_Stars](https://img.shields.io/github/stars/vllm-project/aibrix?style=social&color=white)](https://github.com/vllm-project/aibrix/stargazers)  
   Open-source Kubernetes control plane and building blocks for enterprise vLLM deployments including distributed KV caches, LoRA dynamic loading, and GPU autoscaling.
 
-- **[Seldon Core (`SeldonIO/seldon-core`)](https://github.com/SeldonIO/seldon-core)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/seldon-core?style=social&color=white)](https://github.com/SeldonIO/seldon-core/stargazers)  
+- **[Seldon Core (`SeldonIO/seldon-core`)](https://github.com/SeldonIO/seldon-core)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/seldon-core?style=social&color=white)](https://github.com/SeldonIO/seldon-core/stargazers)  
   Open-source MLOps framework deploying, scaling, and monitoring thousands of ML models on Kubernetes with advanced inference graphs, A/B testing, and Kafka pipelines.
 
-- **[TorchServe (`pytorch/serve`)](https://github.com/pytorch/serve)** [![GitHub stars](https://img.shields.io/github/stars/pytorch/serve?style=social&color=white)](https://github.com/pytorch/serve/stargazers)  
+- **[TorchServe (`pytorch/serve`)](https://github.com/pytorch/serve)** [![GitHub_Stars](https://img.shields.io/github/stars/pytorch/serve?style=social&color=white)](https://github.com/pytorch/serve/stargazers)  
   Flexible PyTorch model serving framework with multi-model management, metrics, and gRPC/REST endpoints.
 
-- **[LitServe (`Lightning-AI/LitServe`)](https://github.com/Lightning-AI/LitServe)** [![GitHub stars](https://img.shields.io/github/stars/Lightning-AI/LitServe?style=social&color=white)](https://github.com/Lightning-AI/LitServe/stargazers)  
+- **[LitServe (`Lightning-AI/LitServe`)](https://github.com/Lightning-AI/LitServe)** [![GitHub_Stars](https://img.shields.io/github/stars/Lightning-AI/LitServe?style=social&color=white)](https://github.com/Lightning-AI/LitServe/stargazers)  
   High-throughput FastAPI-based AI model serving engine by Lightning AI featuring built-in batching, streaming, multi-GPU scaling, and 2x+ speedups over raw FastAPI.
 
-- **[MLServer (`SeldonIO/MLServer`)](https://github.com/SeldonIO/MLServer)** [![GitHub stars](https://img.shields.io/github/stars/SeldonIO/MLServer?style=social&color=white)](https://github.com/SeldonIO/MLServer/stargazers)  
+- **[MLServer (`SeldonIO/MLServer`)](https://github.com/SeldonIO/MLServer)** [![GitHub_Stars](https://img.shields.io/github/stars/SeldonIO/MLServer?style=social&color=white)](https://github.com/SeldonIO/MLServer/stargazers)  
   Python-based, V2-inference-protocol-compatible model server designed to serve scikit-learn, XGBoost, LightGBM, and custom ML models in production.
 
-- **[ONNX Runtime (`microsoft/onnxruntime`)](https://github.com/microsoft/onnxruntime)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=social&color=white)](https://github.com/microsoft/onnxruntime/stargazers)  
+- **[ONNX Runtime (`microsoft/onnxruntime`)](https://github.com/microsoft/onnxruntime)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=social&color=white)](https://github.com/microsoft/onnxruntime/stargazers)  
   Cross-platform, high-performance open-source inference engine accelerating ML and deep learning models across CPU, CUDA, TensorRT, DirectML, ROCm, and CoreML.
 
 **Frameworks for building custom systems**: Combine **vLLM / SGLang** or **NVIDIA Triton Inference Server** (for core inference) with **KServe / Ray Serve / AIBrix** (for Kubernetes autoscaling & KV-cache routing), **BentoML / Cog** (for container packaging), and **LiteLLM + Prometheus** for a complete, production-grade self-hosted AI serving platform.
