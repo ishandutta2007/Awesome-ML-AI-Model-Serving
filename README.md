@@ -127,6 +127,9 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - **[ONNX Runtime (`microsoft/onnxruntime`)](https://github.com/microsoft/onnxruntime)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/onnxruntime?style=social&color=white)](https://github.com/microsoft/onnxruntime/stargazers)  
   Cross-platform, high-performance open-source inference engine accelerating ML and deep learning models across CPU, CUDA, TensorRT, DirectML, ROCm, and CoreML.
 
+- **[ai-panel (`ai-dashboad/ai-panel`)](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+  MIT-licensed, self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing.
+
 **Frameworks for building custom systems**: Combine **vLLM / SGLang** or **NVIDIA Triton Inference Server** (for core inference) with **KServe / Ray Serve / AIBrix** (for Kubernetes autoscaling & KV-cache routing), **BentoML / Cog** (for container packaging), and **LiteLLM + Prometheus** for a complete, production-grade self-hosted AI serving platform.
 
 ## 🤝 How to Contribute
